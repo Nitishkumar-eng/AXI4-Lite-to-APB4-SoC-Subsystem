@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 404">
+<rect width="1060" height="404" fill="#101c30"/>
+<g font-family="monospace" font-size="16" fill="#e0eafa">
+<rect x="412.5" width="65.0" height="360" fill="#286782" opacity=".65"/>
+<text x="445.0" y="25" text-anchor="middle">Setup</text>
+<rect x="477.5" width="130.0" height="360" fill="#88541e" opacity=".65"/>
+<text x="542.5" y="25" text-anchor="middle">Wait ×2</text>
+<rect x="607.5" width="65.0" height="360" fill="#186252" opacity=".65"/>
+<text x="640.0" y="25" text-anchor="middle">Done</text>
+<rect x="672.5" width="260.0" height="360" fill="#494881" opacity=".65"/>
+<text x="802.5" y="25" text-anchor="middle">B blocked</text>
+<path d="M120.0 38V360" stroke="#425473"/>
+<text x="120.0" y="388" text-anchor="middle">30</text>
+<path d="M185.0 38V360" stroke="#425473"/>
+<text x="185.0" y="388" text-anchor="middle">40</text>
+<path d="M250.0 38V360" stroke="#425473"/>
+<text x="250.0" y="388" text-anchor="middle">50</text>
+<path d="M315.0 38V360" stroke="#425473"/>
+<text x="315.0" y="388" text-anchor="middle">60</text>
+<path d="M380.0 38V360" stroke="#425473"/>
+<text x="380.0" y="388" text-anchor="middle">70</text>
+<path d="M445.0 38V360" stroke="#425473"/>
+<text x="445.0" y="388" text-anchor="middle">80</text>
+<path d="M510.0 38V360" stroke="#425473"/>
+<text x="510.0" y="388" text-anchor="middle">90</text>
+<path d="M575.0 38V360" stroke="#425473"/>
+<text x="575.0" y="388" text-anchor="middle">100</text>
+<path d="M640.0 38V360" stroke="#425473"/>
+<text x="640.0" y="388" text-anchor="middle">110</text>
+<path d="M705.0 38V360" stroke="#425473"/>
+<text x="705.0" y="388" text-anchor="middle">120</text>
+<path d="M770.0 38V360" stroke="#425473"/>
+<text x="770.0" y="388" text-anchor="middle">130</text>
+<path d="M835.0 38V360" stroke="#425473"/>
+<text x="835.0" y="388" text-anchor="middle">140</text>
+<path d="M900.0 38V360" stroke="#425473"/>
+<text x="900.0" y="388" text-anchor="middle">150</text>
+<path d="M965.0 38V360" stroke="#425473"/>
+<text x="965.0" y="388" text-anchor="middle">160</text>
+<path d="M1030.0 38V360" stroke="#425473"/>
+<text x="1030.0" y="388" text-anchor="middle">170</text>
+<text x="18" y="388">Time (ns)</text>
+<text x="18" y="65">CLK</text>
+<path d="M120 65H152.5V46H185.0V65H217.5V46H250.0V65H282.5V46H315.0V65H347.5V46H380.0V65H412.5V46H445.0V65H477.5V46H510.0V65H542.5V46H575.0V65H607.5V46H640.0V65H672.5V46H705.0V65H737.5V46H770.0V65H802.5V46H835.0V65H867.5V46H900.0V65H932.5V46H965.0V65H997.5V46H1030.0V65H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="105">WVALID</text>
+<path d="M120 105H185.0V86H250.0V105H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="145">AWVALID</text>
+<path d="M120 145H315.0V126H380.0V145H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="185">PSEL</text>
+<path d="M120 185H412.5V166H672.5V185H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="225">PENABLE</text>
+<path d="M120 225H477.5V206H672.5V225H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="265">PREADY</text>
+<path d="M120 246H477.5V265H607.5V246H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="305">BVALID</text>
+<path d="M120 305H672.5V286H997.5V305H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+<text x="18" y="345">BREADY</text>
+<path d="M120 345H965.0V326H1030.0V345H1030" stroke="#60ebca" stroke-width="2" fill="none"/>
+</g></svg>

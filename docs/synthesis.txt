@@ -1,0 +1,95 @@
+4. Executing CHECK pass (checking for obvious problems).
+Checking module soc_top...
+Checking module bridge...
+Found and reported 0 problems.
+
+5. Printing statistics.
+
+=== soc_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     4510 wires
+     7186 wire bits
+      114 public wires
+     2558 public wire bits
+       25 ports
+      251 port bits
+     6745 cells
+      100   $_ANDNOT_
+     1134   $_AND_
+      132   $_DFFE_PN0P_
+     2080   $_DFFE_PP_
+        2   $_DFF_PN0_
+     1532   $_MUX_
+      746   $_NAND_
+      208   $_NOR_
+       17   $_NOT_
+      356   $_ORNOT_
+      412   $_OR_
+       17   $_XNOR_
+        9   $_XOR_
+        1 submodules
+        1   bridge
+
+=== bridge ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      118 wires
+      452 wire bits
+       44 public wires
+      377 public wire bits
+       32 ports
+      263 port bits
+      303 cells
+        7   $_ANDNOT_
+       84   $_AND_
+      146   $_DFFE_PN0P_
+        5   $_DFF_PN0_
+       40   $_MUX_
+        2   $_NOR_
+        8   $_NOT_
+        3   $_ORNOT_
+        8   $_OR_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     7048 soc_top
+      303 bridge
+
+        +----------Count including submodules.
+        | 
+     4628 wires
+     7638 wire bits
+      158 public wires
+     2935 public wire bits
+       57 ports
+      514 port bits
+        - memories
+        - memory bits
+        - processes
+     7048 cells
+      107   $_ANDNOT_
+     1218   $_AND_
+      278   $_DFFE_PN0P_
+     2080   $_DFFE_PP_
+        7   $_DFF_PN0_
+     1572   $_MUX_
+      746   $_NAND_
+      210   $_NOR_
+       25   $_NOT_
+      359   $_ORNOT_
+      420   $_OR_
+       17   $_XNOR_
+        9   $_XOR_
+        1 submodules
+        1   bridge
+
+6. Executing JSON backend.
+
+End of script. Logfile hash: bceef111be, time: 20.39s, user: 20.39s, system: 0.00s
+Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+Time spent: 91% 1x abc (18 sec), 1% 2x write_json (0 sec), ...
