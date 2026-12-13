@@ -9,8 +9,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
-      - run: make test
-      - run: make synth
+      - run: make figures
+      - run: make synth xc7
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -19,3 +19,6 @@ jobs:
             build/soc.vcd
             build/synth.log
             build/netlist.json
+            build/xc7.log
+            build/xc7.json
+            docs/*.svg

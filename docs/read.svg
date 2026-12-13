@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540">
+<title>02   Byte enables  /  masked write and readback</title>
+<rect width="100%" height="100%" fill="#101c30"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#e2ebfa" font-size="15">
+<text x="20" y="33" font-size="21" font-weight="bold">02   Byte enables  /  masked write and readback</text>
+<rect x="282.3181818181818" y="48" width="190.90909090909088" height="451" fill="#8bc6ff" opacity=".21"/>
+<text x="377.77272727272725" y="68" fill="#8bc6ff" text-anchor="middle">Lanes 0 + 2</text>
+<rect x="711.8636363636364" y="48" width="190.90909090909088" height="451" fill="#ffb971" opacity=".21"/>
+<text x="807.3181818181818" y="68" fill="#ffb971" text-anchor="middle">Read</text>
+<rect x="902.7727272727273" y="48" width="262.5" height="451" fill="#69efce" opacity=".21"/>
+<text x="1034.0227272727273" y="68" fill="#69efce" text-anchor="middle">11BB33DD</text>
+<path d="M163.0 78V500" stroke="#30425a"/>
+<text x="163.0" y="526" text-anchor="middle" fill="#acbdd7">190</text>
+<path d="M258.45454545454544 78V500" stroke="#30425a"/>
+<text x="258.45454545454544" y="526" text-anchor="middle" fill="#acbdd7">210</text>
+<path d="M353.9090909090909 78V500" stroke="#30425a"/>
+<text x="353.9090909090909" y="526" text-anchor="middle" fill="#acbdd7">230</text>
+<path d="M449.3636363636364 78V500" stroke="#30425a"/>
+<text x="449.3636363636364" y="526" text-anchor="middle" fill="#acbdd7">250</text>
+<path d="M544.8181818181818 78V500" stroke="#30425a"/>
+<text x="544.8181818181818" y="526" text-anchor="middle" fill="#acbdd7">270</text>
+<path d="M640.2727272727273 78V500" stroke="#30425a"/>
+<text x="640.2727272727273" y="526" text-anchor="middle" fill="#acbdd7">290</text>
+<path d="M735.7272727272727 78V500" stroke="#30425a"/>
+<text x="735.7272727272727" y="526" text-anchor="middle" fill="#acbdd7">310</text>
+<path d="M831.1818181818181 78V500" stroke="#30425a"/>
+<text x="831.1818181818181" y="526" text-anchor="middle" fill="#acbdd7">330</text>
+<path d="M926.6363636363636 78V500" stroke="#30425a"/>
+<text x="926.6363636363636" y="526" text-anchor="middle" fill="#acbdd7">350</text>
+<path d="M1022.090909090909 78V500" stroke="#30425a"/>
+<text x="1022.090909090909" y="526" text-anchor="middle" fill="#acbdd7">370</text>
+<path d="M1117.5454545454545 78V500" stroke="#30425a"/>
+<text x="1117.5454545454545" y="526" text-anchor="middle" fill="#acbdd7">390</text>
+<path d="M1213.0 78V500" stroke="#30425a"/>
+<text x="1213.0" y="526" text-anchor="middle" fill="#acbdd7">410</text>
+<text x="20" y="526">Time (ns)</text>
+<text x="20" y="102">CLK</text>
+<path d="M163 106H186.86V87H210.73V106H234.59V87H258.45V106H282.32V87H306.18V106H330.05V87H353.91V106H377.77V87H401.64V106H425.50V87H449.36V106H473.23V87H497.09V106H520.95V87H544.82V106H568.68V87H592.55V106H616.41V87H640.27V106H664.14V87H688.00V106H711.86V87H735.73V106H759.59V87H783.45V106H807.32V87H831.18V106H855.05V87H878.91V106H902.77V87H926.64V106H950.50V87H974.36V106H998.23V87H1022.09V106H1045.95V87H1069.82V106H1093.68V87H1117.55V106H1141.41V87H1165.27V106H1189.14V87H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="139">RAM_SEL</text>
+<path d="M163 143H282.32V124H473.23V143H711.86V124H902.77V143H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="176">PWRITE</text>
+<path d="M163 161H711.86V180H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="213">PENABLE</text>
+<path d="M163 217H330.05V198H473.23V217H759.59V198H902.77V217H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="250">PREADY</text>
+<path d="M163 235H330.05V254H425.50V235H759.59V254H855.05V235H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="287">PSTRB</text>
+<path d="M163.0 282L167.0 270H230.5909090909091L234.5909090909091 282L230.5909090909091 294H167.0Z" fill="#192e4b" stroke="#91bfff"><title>1111</title></path>
+<text x="198.79545454545456" y="287" text-anchor="middle">1111</text>
+<path d="M234.5909090909091 282L238.5909090909091 270H707.8636363636364L711.8636363636364 282L707.8636363636364 294H238.5909090909091Z" fill="#192e4b" stroke="#91bfff"><title>0101</title></path>
+<text x="473.22727272727275" y="287" text-anchor="middle">0101</text>
+<path d="M711.8636363636364 282L715.8636363636364 270H1209.0L1213.0 282L1209.0 294H715.8636363636364Z" fill="#192e4b" stroke="#91bfff"><title>0000</title></path>
+<text x="962.4318181818182" y="287" text-anchor="middle">0000</text>
+<text x="20" y="324">PWDATA</text>
+<path d="M163.0 319L167.0 307H230.5909090909091L234.5909090909091 319L230.5909090909091 331H167.0Z" fill="#192e4b" stroke="#91bfff"><title>11223344</title></path>
+<path d="M234.5909090909091 319L238.5909090909091 307H707.8636363636364L711.8636363636364 319L707.8636363636364 331H238.5909090909091Z" fill="#192e4b" stroke="#91bfff"><title>AABBCCDD</title></path>
+<text x="473.22727272727275" y="324" text-anchor="middle">AABBCCDD</text>
+<path d="M711.8636363636364 319L715.8636363636364 307H1209.0L1213.0 319L1209.0 331H715.8636363636364Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="962.4318181818182" y="324" text-anchor="middle">0</text>
+<text x="20" y="361">PRDATA</text>
+<path d="M163.0 356L167.0 344H278.3181818181818L282.3181818181818 356L278.3181818181818 368H167.0Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="222.6590909090909" y="361" text-anchor="middle">0</text>
+<path d="M282.3181818181818 356L286.3181818181818 344H326.0454545454545L330.0454545454545 356L326.0454545454545 368H286.3181818181818Z" fill="#192e4b" stroke="#91bfff"><title>X</title></path>
+<text x="306.18181818181813" y="361" text-anchor="middle">X</text>
+<path d="M330.0454545454545 356L334.0454545454545 344H469.2272727272727L473.2272727272727 356L469.2272727272727 368H334.0454545454545Z" fill="#192e4b" stroke="#91bfff"><title>11223344</title></path>
+<text x="401.6363636363636" y="361" text-anchor="middle">11223344</text>
+<path d="M473.2272727272727 356L477.2272727272727 344H707.8636363636364L711.8636363636364 356L707.8636363636364 368H477.2272727272727Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="592.5454545454545" y="361" text-anchor="middle">0</text>
+<path d="M711.8636363636364 356L715.8636363636364 344H755.590909090909L759.590909090909 356L755.590909090909 368H715.8636363636364Z" fill="#192e4b" stroke="#91bfff"><title>11223344</title></path>
+<path d="M759.590909090909 356L763.590909090909 344H898.7727272727273L902.7727272727273 356L898.7727272727273 368H763.590909090909Z" fill="#192e4b" stroke="#91bfff"><title>11BB33DD</title></path>
+<text x="831.1818181818181" y="361" text-anchor="middle">11BB33DD</text>
+<path d="M902.7727272727273 356L906.7727272727273 344H1209.0L1213.0 356L1209.0 368H906.7727272727273Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="1057.8863636363635" y="361" text-anchor="middle">0</text>
+<text x="20" y="398">RVALID</text>
+<path d="M163 402H902.77V383H1189.14V402H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="435">RREADY</text>
+<path d="M163 439H1165.27V420H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="472">RDATA</text>
+<path d="M163.0 467L167.0 455H898.7727272727273L902.7727272727273 467L898.7727272727273 479H167.0Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="532.8863636363636" y="472" text-anchor="middle">0</text>
+<path d="M902.7727272727273 467L906.7727272727273 455H1209.0L1213.0 467L1209.0 479H906.7727272727273Z" fill="#192e4b" stroke="#91bfff"><title>11BB33DD</title></path>
+<text x="1057.8863636363635" y="472" text-anchor="middle">11BB33DD</text>
+</g></svg>

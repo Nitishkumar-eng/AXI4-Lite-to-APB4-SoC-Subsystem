@@ -22,7 +22,7 @@ module soc_top (
     wire gpio_sel = psel && paddr[31:12] == 20'h40000;
     wire timer_sel = psel && paddr[31:12] == 20'h40001;
     wire ram_sel = psel && paddr[31:12] == 20'h40002;
-    wire decode_error = !(gpio_sel || timer_sel || ram_sel);
+    wire decode_error = psel && !(gpio_sel || timer_sel || ram_sel);
     reg [1:0] delay_count;
     wire pready = !ram_sel || delay_count == 0;
     wire commit = penable && pready && !pslverr && pwrite;

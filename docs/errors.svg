@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540">
+<title>04   Error responses  /  read-only and unmapped addresses</title>
+<rect width="100%" height="100%" fill="#101c30"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#e2ebfa" font-size="15">
+<text x="20" y="33" font-size="21" font-weight="bold">04   Error responses  /  read-only and unmapped addresses</text>
+<rect x="282.3181818181818" y="48" width="95.45454545454544" height="451" fill="#ffb971" opacity=".21"/>
+<text x="330.0454545454545" y="68" fill="#ffb971" text-anchor="middle">RO</text>
+<rect x="616.4090909090909" y="48" width="95.4545454545455" height="451" fill="#8bc6ff" opacity=".21"/>
+<text x="664.1363636363636" y="68" fill="#8bc6ff" text-anchor="middle">Miss</text>
+<rect x="950.5" y="48" width="95.4545454545455" height="451" fill="#8bc6ff" opacity=".21"/>
+<text x="998.2272727272727" y="68" fill="#8bc6ff" text-anchor="middle">Miss</text>
+<path d="M163.0 78V500" stroke="#30425a"/>
+<text x="163.0" y="526" text-anchor="middle" fill="#acbdd7">1260</text>
+<path d="M258.45454545454544 78V500" stroke="#30425a"/>
+<text x="258.45454545454544" y="526" text-anchor="middle" fill="#acbdd7">1280</text>
+<path d="M353.9090909090909 78V500" stroke="#30425a"/>
+<text x="353.9090909090909" y="526" text-anchor="middle" fill="#acbdd7">1300</text>
+<path d="M449.3636363636364 78V500" stroke="#30425a"/>
+<text x="449.3636363636364" y="526" text-anchor="middle" fill="#acbdd7">1320</text>
+<path d="M544.8181818181818 78V500" stroke="#30425a"/>
+<text x="544.8181818181818" y="526" text-anchor="middle" fill="#acbdd7">1340</text>
+<path d="M640.2727272727273 78V500" stroke="#30425a"/>
+<text x="640.2727272727273" y="526" text-anchor="middle" fill="#acbdd7">1360</text>
+<path d="M735.7272727272727 78V500" stroke="#30425a"/>
+<text x="735.7272727272727" y="526" text-anchor="middle" fill="#acbdd7">1380</text>
+<path d="M831.1818181818181 78V500" stroke="#30425a"/>
+<text x="831.1818181818181" y="526" text-anchor="middle" fill="#acbdd7">1400</text>
+<path d="M926.6363636363636 78V500" stroke="#30425a"/>
+<text x="926.6363636363636" y="526" text-anchor="middle" fill="#acbdd7">1420</text>
+<path d="M1022.090909090909 78V500" stroke="#30425a"/>
+<text x="1022.090909090909" y="526" text-anchor="middle" fill="#acbdd7">1440</text>
+<path d="M1117.5454545454545 78V500" stroke="#30425a"/>
+<text x="1117.5454545454545" y="526" text-anchor="middle" fill="#acbdd7">1460</text>
+<path d="M1213.0 78V500" stroke="#30425a"/>
+<text x="1213.0" y="526" text-anchor="middle" fill="#acbdd7">1480</text>
+<text x="20" y="526">Time (ns)</text>
+<text x="20" y="102">CLK</text>
+<path d="M163 106H186.86V87H210.73V106H234.59V87H258.45V106H282.32V87H306.18V106H330.05V87H353.91V106H377.77V87H401.64V106H425.50V87H449.36V106H473.23V87H497.09V106H520.95V87H544.82V106H568.68V87H592.55V106H616.41V87H640.27V106H664.14V87H688.00V106H711.86V87H735.73V106H759.59V87H783.45V106H807.32V87H831.18V106H855.05V87H878.91V106H902.77V87H926.64V106H950.50V87H974.36V106H998.23V87H1022.09V106H1045.95V87H1069.82V106H1093.68V87H1117.55V106H1141.41V87H1165.27V106H1189.14V87H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="139">PSEL</text>
+<path d="M163 143H282.32V124H377.77V143H616.41V124H711.86V143H950.50V124H1045.95V143H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="176">PENABLE</text>
+<path d="M163 180H330.05V161H377.77V180H664.14V161H711.86V180H998.23V161H1045.95V180H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="213">TIMER_SEL</text>
+<path d="M163 217H282.32V198H377.77V217H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="250">PSLVERR</text>
+<path d="M163 254H282.32V235H377.77V254H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="287">DECODE_ERROR</text>
+<path d="M163 291H616.41V272H711.86V291H950.50V272H1045.95V291H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="324">BVALID</text>
+<path d="M163 328H377.77V309H473.23V328H711.86V309H807.32V328H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="361">BRESP</text>
+<path d="M163.0 356L167.0 344H707.8636363636364L711.8636363636364 356L707.8636363636364 368H167.0Z" fill="#192e4b" stroke="#ffad84"><title>SLVERR</title></path>
+<text x="437.4318181818182" y="361" text-anchor="middle">SLVERR</text>
+<path d="M711.8636363636364 356L715.8636363636364 344H1209.0L1213.0 356L1209.0 368H715.8636363636364Z" fill="#192e4b" stroke="#ffad84"><title>DECERR</title></path>
+<text x="962.4318181818182" y="361" text-anchor="middle">DECERR</text>
+<text x="20" y="398">RVALID</text>
+<path d="M163 402H1045.95V383H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="435">RRESP</text>
+<path d="M163.0 430L167.0 418H1041.9545454545455L1045.9545454545455 430L1041.9545454545455 442H167.0Z" fill="#192e4b" stroke="#ffad84"><title>SLVERR</title></path>
+<text x="604.4772727272727" y="435" text-anchor="middle">SLVERR</text>
+<path d="M1045.9545454545455 430L1049.9545454545455 418H1209.0L1213.0 430L1209.0 442H1049.9545454545455Z" fill="#192e4b" stroke="#ffad84"><title>DECERR</title></path>
+<text x="1129.4772727272727" y="435" text-anchor="middle">DECERR</text>
+<text x="20" y="472">RDATA</text>
+<path d="M163.0 467L167.0 455H1209.0L1213.0 467L1209.0 479H167.0Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="688.0" y="472" text-anchor="middle">0</text>
+</g></svg>

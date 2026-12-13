@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="466" viewBox="0 0 1240 466">
+<title>05   One-shot timer  /  six clock cycles to interrupt</title>
+<rect width="100%" height="100%" fill="#101c30"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#e2ebfa" font-size="15">
+<text x="20" y="33" font-size="21" font-weight="bold">05   One-shot timer  /  six clock cycles to interrupt</text>
+<rect x="327.0625" y="48" width="131.25" height="377" fill="#8bc6ff" opacity=".21"/>
+<text x="392.6875" y="68" fill="#8bc6ff" text-anchor="middle">Start</text>
+<rect x="458.3125" y="48" width="393.75" height="377" fill="#ffb971" opacity=".21"/>
+<text x="655.1875" y="68" fill="#ffb971" text-anchor="middle">Countdown</text>
+<rect x="852.0625" y="48" width="360.9375" height="377" fill="#69efce" opacity=".21"/>
+<text x="1032.53125" y="68" fill="#69efce" text-anchor="middle">IRQ asserted</text>
+<path d="M163.0 78V426" stroke="#30425a"/>
+<text x="163.0" y="452" text-anchor="middle" fill="#acbdd7">1560</text>
+<path d="M228.625 78V426" stroke="#30425a"/>
+<text x="228.625" y="452" text-anchor="middle" fill="#acbdd7">1570</text>
+<path d="M294.25 78V426" stroke="#30425a"/>
+<text x="294.25" y="452" text-anchor="middle" fill="#acbdd7">1580</text>
+<path d="M359.875 78V426" stroke="#30425a"/>
+<text x="359.875" y="452" text-anchor="middle" fill="#acbdd7">1590</text>
+<path d="M425.5 78V426" stroke="#30425a"/>
+<text x="425.5" y="452" text-anchor="middle" fill="#acbdd7">1600</text>
+<path d="M491.125 78V426" stroke="#30425a"/>
+<text x="491.125" y="452" text-anchor="middle" fill="#acbdd7">1610</text>
+<path d="M556.75 78V426" stroke="#30425a"/>
+<text x="556.75" y="452" text-anchor="middle" fill="#acbdd7">1620</text>
+<path d="M622.375 78V426" stroke="#30425a"/>
+<text x="622.375" y="452" text-anchor="middle" fill="#acbdd7">1630</text>
+<path d="M688.0 78V426" stroke="#30425a"/>
+<text x="688.0" y="452" text-anchor="middle" fill="#acbdd7">1640</text>
+<path d="M753.625 78V426" stroke="#30425a"/>
+<text x="753.625" y="452" text-anchor="middle" fill="#acbdd7">1650</text>
+<path d="M819.25 78V426" stroke="#30425a"/>
+<text x="819.25" y="452" text-anchor="middle" fill="#acbdd7">1660</text>
+<path d="M884.875 78V426" stroke="#30425a"/>
+<text x="884.875" y="452" text-anchor="middle" fill="#acbdd7">1670</text>
+<path d="M950.5 78V426" stroke="#30425a"/>
+<text x="950.5" y="452" text-anchor="middle" fill="#acbdd7">1680</text>
+<path d="M1016.125 78V426" stroke="#30425a"/>
+<text x="1016.125" y="452" text-anchor="middle" fill="#acbdd7">1690</text>
+<path d="M1081.75 78V426" stroke="#30425a"/>
+<text x="1081.75" y="452" text-anchor="middle" fill="#acbdd7">1700</text>
+<path d="M1147.375 78V426" stroke="#30425a"/>
+<text x="1147.375" y="452" text-anchor="middle" fill="#acbdd7">1710</text>
+<path d="M1213.0 78V426" stroke="#30425a"/>
+<text x="1213.0" y="452" text-anchor="middle" fill="#acbdd7">1720</text>
+<text x="20" y="452">Time (ns)</text>
+<text x="20" y="102">CLK</text>
+<path d="M163 106H195.81V87H228.62V106H261.44V87H294.25V106H327.06V87H359.88V106H392.69V87H425.50V106H458.31V87H491.12V106H523.94V87H556.75V106H589.56V87H622.38V106H655.19V87H688.00V106H720.81V87H753.62V106H786.44V87H819.25V106H852.06V87H884.88V106H917.69V87H950.50V106H983.31V87H1016.12V106H1048.94V87H1081.75V106H1114.56V87H1147.38V106H1180.19V87H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="139">TIMER_SEL</text>
+<path d="M163 143H327.06V124H458.31V143H983.31V124H1114.56V143H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="176">PENABLE</text>
+<path d="M163 180H392.69V161H458.31V180H1048.94V161H1114.56V180H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="213">PWRITE</text>
+<path d="M163 198H983.31V217H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="250">RUNNING</text>
+<path d="M163 254H458.31V235H852.06V254H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="287">COUNT</text>
+<path d="M163.0 282L167.0 270H454.3125L458.3125 282L454.3125 294H167.0Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="310.65625" y="287" text-anchor="middle">0</text>
+<path d="M458.3125 282L462.3125 270H519.9375L523.9375 282L519.9375 294H462.3125Z" fill="#192e4b" stroke="#91bfff"><title>6</title></path>
+<text x="491.125" y="287" text-anchor="middle">6</text>
+<path d="M523.9375 282L527.9375 270H585.5625L589.5625 282L585.5625 294H527.9375Z" fill="#192e4b" stroke="#91bfff"><title>5</title></path>
+<text x="556.75" y="287" text-anchor="middle">5</text>
+<path d="M589.5625 282L593.5625 270H651.1875L655.1875 282L651.1875 294H593.5625Z" fill="#192e4b" stroke="#91bfff"><title>4</title></path>
+<text x="622.375" y="287" text-anchor="middle">4</text>
+<path d="M655.1875 282L659.1875 270H716.8125L720.8125 282L716.8125 294H659.1875Z" fill="#192e4b" stroke="#91bfff"><title>3</title></path>
+<text x="688.0" y="287" text-anchor="middle">3</text>
+<path d="M720.8125 282L724.8125 270H782.4375L786.4375 282L782.4375 294H724.8125Z" fill="#192e4b" stroke="#91bfff"><title>2</title></path>
+<text x="753.625" y="287" text-anchor="middle">2</text>
+<path d="M786.4375 282L790.4375 270H848.0625L852.0625 282L848.0625 294H790.4375Z" fill="#192e4b" stroke="#91bfff"><title>1</title></path>
+<text x="819.25" y="287" text-anchor="middle">1</text>
+<path d="M852.0625 282L856.0625 270H1209.0L1213.0 282L1209.0 294H856.0625Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="1032.53125" y="287" text-anchor="middle">0</text>
+<text x="20" y="324">IRQ_EN</text>
+<path d="M163 328H458.31V309H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="361">PENDING</text>
+<path d="M163 365H852.06V346H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="398">IRQ</text>
+<path d="M163 402H852.06V383H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+</g></svg>

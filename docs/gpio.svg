@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="577" viewBox="0 0 1240 577">
+<title>03   GPIO  /  read completes while B is stalled</title>
+<rect width="100%" height="100%" fill="#101c30"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#e2ebfa" font-size="15">
+<text x="20" y="33" font-size="21" font-weight="bold">03   GPIO  /  read completes while B is stalled</text>
+<rect x="301.1578947368421" y="48" width="110.5263157894737" height="488" fill="#8bc6ff" opacity=".21"/>
+<text x="356.42105263157896" y="68" fill="#8bc6ff" text-anchor="middle">OUT</text>
+<rect x="466.9473684210526" y="48" width="110.52631578947364" height="488" fill="#69efce" opacity=".21"/>
+<text x="522.2105263157894" y="68" fill="#69efce" text-anchor="middle">IN</text>
+<rect x="688.0" y="48" width="442.10526315789457" height="488" fill="#ffb971" opacity=".21"/>
+<text x="909.0526315789473" y="68" fill="#ffb971" text-anchor="middle">B still pending</text>
+<path d="M163.0 78V537" stroke="#30425a"/>
+<text x="163.0" y="563" text-anchor="middle" fill="#acbdd7">410</text>
+<path d="M273.5263157894737 78V537" stroke="#30425a"/>
+<text x="273.5263157894737" y="563" text-anchor="middle" fill="#acbdd7">430</text>
+<path d="M384.0526315789474 78V537" stroke="#30425a"/>
+<text x="384.0526315789474" y="563" text-anchor="middle" fill="#acbdd7">450</text>
+<path d="M494.57894736842104 78V537" stroke="#30425a"/>
+<text x="494.57894736842104" y="563" text-anchor="middle" fill="#acbdd7">470</text>
+<path d="M605.1052631578948 78V537" stroke="#30425a"/>
+<text x="605.1052631578948" y="563" text-anchor="middle" fill="#acbdd7">490</text>
+<path d="M715.6315789473684 78V537" stroke="#30425a"/>
+<text x="715.6315789473684" y="563" text-anchor="middle" fill="#acbdd7">510</text>
+<path d="M826.1578947368421 78V537" stroke="#30425a"/>
+<text x="826.1578947368421" y="563" text-anchor="middle" fill="#acbdd7">530</text>
+<path d="M936.6842105263157 78V537" stroke="#30425a"/>
+<text x="936.6842105263157" y="563" text-anchor="middle" fill="#acbdd7">550</text>
+<path d="M1047.2105263157896 78V537" stroke="#30425a"/>
+<text x="1047.2105263157896" y="563" text-anchor="middle" fill="#acbdd7">570</text>
+<path d="M1157.7368421052631 78V537" stroke="#30425a"/>
+<text x="1157.7368421052631" y="563" text-anchor="middle" fill="#acbdd7">590</text>
+<text x="20" y="563">Time (ns)</text>
+<text x="20" y="102">CLK</text>
+<path d="M163 106H190.63V87H218.26V106H245.89V87H273.53V106H301.16V87H328.79V106H356.42V87H384.05V106H411.68V87H439.32V106H466.95V87H494.58V106H522.21V87H549.84V106H577.47V87H605.11V106H632.74V87H660.37V106H688.00V87H715.63V106H743.26V87H770.89V106H798.53V87H826.16V106H853.79V87H881.42V106H909.05V87H936.68V106H964.32V87H991.95V106H1019.58V87H1047.21V106H1074.84V87H1102.47V106H1130.11V87H1157.74V106H1185.37V87H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="139">AWVALID</text>
+<path d="M163 143H218.26V124H273.53V143H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="176">ARVALID</text>
+<path d="M163 180H218.26V161H273.53V180H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="213">GPIO_SEL</text>
+<path d="M163 217H301.16V198H411.68V217H466.95V198H577.47V217H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="250">PENABLE</text>
+<path d="M163 254H356.42V235H411.68V254H522.21V235H577.47V254H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="287">PWRITE</text>
+<path d="M163 291H301.16V272H466.95V291H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="324">GPIO_OUT</text>
+<path d="M163.0 319L167.0 307H407.6842105263158L411.6842105263158 319L407.6842105263158 331H167.0Z" fill="#192e4b" stroke="#91bfff"><title>0</title></path>
+<text x="287.3421052631579" y="324" text-anchor="middle">0</text>
+<path d="M411.6842105263158 319L415.6842105263158 307H1209.0L1213.0 319L1209.0 331H415.6842105263158Z" fill="#192e4b" stroke="#91bfff"><title>7B</title></path>
+<text x="812.3421052631579" y="324" text-anchor="middle">7B</text>
+<text x="20" y="361">BVALID</text>
+<path d="M163 365H411.68V346H1185.37V365H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="398">BREADY</text>
+<path d="M163 402H1157.74V383H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="435">RVALID</text>
+<path d="M163 439H577.47V420H688.00V439H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="472">RREADY</text>
+<path d="M163 476H660.37V457H715.63V476H1213" fill="none" stroke="#63e4ca" stroke-width="2"/>
+<text x="20" y="509">RDATA</text>
+<path d="M163.0 504L167.0 492H573.4736842105262L577.4736842105262 504L573.4736842105262 516H167.0Z" fill="#192e4b" stroke="#91bfff"><title>11BB33DD</title></path>
+<text x="370.2368421052631" y="509" text-anchor="middle">11BB33DD</text>
+<path d="M577.4736842105262 504L581.4736842105262 492H1209.0L1213.0 504L1209.0 516H581.4736842105262Z" fill="#192e4b" stroke="#91bfff"><title>FA57CAFE</title></path>
+<text x="895.2368421052631" y="509" text-anchor="middle">FA57CAFE</text>
+</g></svg>

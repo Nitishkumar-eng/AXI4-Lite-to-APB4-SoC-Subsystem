@@ -20,6 +20,7 @@ module tb;
         else begin
             if (dut.penable !== access_due) $fatal(1,"APB phase");
             if (access_due && (!dut.psel || payload !== saved)) $fatal(1,"APB changed");
+            if (!dut.psel && dut.decode_error) $fatal(1,"idle decode error");
             if (dut.psel) begin
                 if (dut.pprot !== (dut.pwrite ? 3'd5 : 3'd2)) $fatal(1,"PROT");
                 if (!dut.pwrite && dut.pstrb !== 0) $fatal(1,"read strobe");
@@ -147,6 +148,29 @@ module tb;
         repeat(5) @(negedge clk);
         if (bvalid || rvalid || irq || gpio_out || gpio_oe) $fatal(1,"reset");
         rd(M,model[0],0,0);
+        // A missing W beat must not prevent an unrelated read from finishing.
+        // Keep both response channels ready before the requests arrive.
+        @(negedge clk);
+        bready=1; rready=1;
+        awvalid=1; awaddr=G; awprot=5;
+        arvalid=1; araddr=G+8; arprot=2;
+        @(posedge clk);
+        if ({awready,arready} !== 2'b11) $fatal(1,"slots blocked");
+        @(negedge clk); awvalid=0; arvalid=0;
+        do begin
+            @(posedge clk);
+            if (bvalid || awready || !wready) $fatal(1,"partial write");
+        end while (!rvalid);
+        if (rresp !== 0 || rdata !== gpio_in) $fatal(1,"independent read");
+        reads=reads+1;
+        @(negedge clk); wvalid=1; wdata=32'hdeadcafe; wstrb=4'b1010;
+        @(negedge clk); wvalid=0;
+        do @(posedge clk); while (!bvalid);
+        if (bresp !== 0 || gpio_out !== 32'hde00ca00) $fatal(1,"late W");
+        writes=writes+1;
+        @(negedge clk); bready=0; rready=0;
+        if (bvalid || rvalid) $fatal(1,"response did not retire");
+        rd(G,32'hde00ca00,0,0);
         if (transfers != reads+writes) $fatal(1,"duplicate");
         $display("PASS writes=%0d reads=%0d APB completions=%0d wait cycles=%0d",writes,reads,transfers,waits);
         $finish;

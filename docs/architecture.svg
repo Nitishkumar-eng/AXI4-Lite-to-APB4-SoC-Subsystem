@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+<title>AXI4-Lite to APB4 subsystem architecture</title>
+<defs>
+  <marker id="req" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#76baff"/></marker>
+  <marker id="ret" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#60e3c5"/></marker>
+</defs>
+<rect width="1200" height="760" fill="#101c30"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#eff6ff" font-size="18">
+<text x="34" y="48" font-size="29" font-weight="bold">AXI4-Lite to APB4</text>
+<text x="1165" y="45" text-anchor="end" fill="#b3c6df">32-bit data   /   single clock   /   active-low reset</text>
+<rect x="218" y="85" width="471" height="557" rx="16" fill="#152941" stroke="#446180"/>
+<rect x="715" y="85" width="455" height="557" rx="16" fill="#152941" stroke="#446180"/>
+<g font-weight="bold" fill="#90bcff" font-size="16">
+<text x="240" y="119">BRIDGE   /   bridge.sv</text>
+<text x="737" y="119">APB4 FABRIC   /   soc_top.sv</text>
+</g>
+<g fill="#203c60" stroke="#76baff" stroke-width="1.5">
+<rect x="30" y="155" width="144" height="435" rx="10"/>
+<rect x="242" y="155" width="187" height="73" rx="9"/>
+<rect x="242" y="262" width="187" height="73" rx="9"/>
+<rect x="242" y="369" width="187" height="73" rx="9"/>
+<rect x="470" y="195" width="195" height="97" rx="9"/>
+<rect x="470" y="343" width="195" height="99" rx="9"/>
+<rect x="739" y="155" width="153" height="287" rx="9"/>
+<rect x="932" y="155" width="213" height="81" rx="9"/>
+<rect x="932" y="258" width="213" height="81" rx="9"/>
+<rect x="932" y="361" width="213" height="81" rx="9"/>
+</g>
+<g fill="#123b40" stroke="#60e3c5" stroke-width="1.5">
+<rect x="739" y="508" width="406" height="94" rx="9"/>
+<rect x="242" y="508" width="423" height="94" rx="9"/>
+</g>
+<g fill="none" stroke="#76baff" stroke-width="2" marker-end="url(#req)">
+<path d="M174 192H241"/><path d="M174 299H241"/><path d="M174 406H241"/>
+<path d="M429 192H448V218H469"/><path d="M429 299H448V245H469"/><path d="M429 406H455V273H469"/>
+<path d="M568 292V342"/><path d="M665 393H738"/>
+<path d="M892 195H931"/><path d="M892 298H931"/><path d="M892 401H931"/>
+</g>
+<g fill="none" stroke="#60e3c5" stroke-width="2" marker-end="url(#ret)">
+<path d="M815 442V507"/><path d="M1145 195H1158V472H1038V507"/>
+<path d="M739 555H666"/><path d="M242 535H175"/><path d="M242 578H175"/>
+</g>
+<path d="M1145 298H1158M1145 401H1158" stroke="#60e3c5" stroke-width="2"/>
+<g text-anchor="middle" font-weight="bold">
+<text x="102" y="278">AXI4-Lite</text><text x="102" y="305">initiator</text>
+<text x="335" y="185">Write address</text><text x="335" y="292">Write data</text><text x="335" y="399">Read address</text>
+<text x="568" y="234">Round-robin</text><text x="568" y="380">APB controller</text>
+<text x="815" y="264">Address</text><text x="815" y="288">decoder</text>
+<text x="1038" y="187">GPIO</text><text x="1038" y="290">Timer + IRQ</text><text x="1038" y="393">256 B RAM</text>
+<text x="942" y="545">Return mux</text><text x="454" y="545">Response registers</text>
+</g>
+<g text-anchor="middle" font-size="16" fill="#c9dcf6">
+<text x="208" y="182">AW</text><text x="208" y="289">W</text><text x="208" y="396">AR</text>
+<text x="208" y="526">B</text><text x="208" y="569">R</text>
+<text x="335" y="210">AWADDR, PROT</text><text x="335" y="317">WDATA, STRB</text><text x="335" y="424">ARADDR, PROT</text>
+<text x="568" y="261">AW + W or AR</text><text x="568" y="408">Idle → Setup → Access</text>
+<text x="815" y="323">3 × 4 KiB</text><text x="815" y="346">windows</text>
+<text x="1038" y="214">0x4000_0000</text><text x="1038" y="317">0x4000_1000</text><text x="1038" y="420">0x4000_2000</text>
+<text x="942" y="574">PRDATA, PREADY, PSLVERR, decode error</text>
+<text x="454" y="574">Hold each result until READY</text>
+</g>
+<text x="34" y="696" fill="#76baff" font-weight="bold">Request</text>
+<text x="146" y="696">One pending read and one pending write share a single APB transfer path.</text>
+<text x="34" y="730" fill="#60e3c5" font-weight="bold">Return</text>
+<text x="146" y="730">The selected peripheral completes on PENABLE and PREADY. Errors propagate to BRESP or RRESP.</text>
+</g></svg>

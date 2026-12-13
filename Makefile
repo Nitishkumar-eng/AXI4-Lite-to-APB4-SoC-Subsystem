@@ -13,3 +13,11 @@ synth:
 
 clean:
 	rm -rf build
+
+.PHONY: figures xc7
+figures: test
+	python3 scripts/trace.py
+
+xc7:
+	mkdir -p build
+	$(YOSYS) -q -l build/xc7.log -p 'read_verilog -sv rtl/*.sv; synth_xilinx -family xc7 -top soc_top -noiopad; check -assert; stat -tech xilinx; write_json build/xc7.json'

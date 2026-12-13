@@ -2,20 +2,19 @@
 
 A 32-bit SystemVerilog peripheral subsystem for a single synchronous clock domain. An AXI4-Lite initiator can drive GPIO, schedule interrupts and access 256 bytes of scratch RAM through one APB4 bus.
 
-```mermaid
-flowchart TD
-    A[AXI4-Lite initiator] -->|AW and W| W[Independent address and data slots]
-    A -->|AR| R[Read slot]
-    W --> B[Round-robin arbiter]
-    R --> B
-    B --> F[APB setup and access]
-    F --> D[Address decoder]
-    D --> G[GPIO]
-    D --> T[Timer]
-    D --> M[Scratch RAM]
-    T --> I[IRQ]
-    F -->|Registered B and R responses| A
-```
+## Architecture
+
+![Request channels, arbitration, APB peripherals and return path](docs/architecture.svg)
+
+[Six annotated waveforms](docs/waveforms.md) · [Xilinx 7-series report](docs/xc7.txt) · [GitHub Actions](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions)
+
+| Controller state | Bus behavior | Next state |
+|---|---|---|
+| IDLE | Collect request slots and arbitrate eligible transfers | SETUP when a request wins |
+| SETUP | PSEL high, PENABLE low, address and control valid | ACCESS after one cycle |
+| ACCESS | Hold payload and PENABLE high | Wait for PREADY, then capture the response and return to IDLE |
+
+With an empty bridge, the last required AXI request handshake occurs at edge N. Setup starts at N+1. A GPIO or timer response becomes valid just after N+3 and a RAM response just after N+5. Arbitration and response backpressure can add latency.
 
 ## Run locally
 
@@ -25,7 +24,8 @@ Install GNU Make, Icarus Verilog and Yosys. Run from the repository root.
 make test                  # Self-checking simulation and VCD
 make synth                 # Generic synthesis, structural check and JSON netlist
 gtkwave build/soc.vcd      # Optional interactive inspection
-python3 scripts/trace.py   # Regenerate the first-write illustration
+make figures               # Simulate and regenerate all six SVGs using Python 3
+make xc7                   # Xilinx 7-series synthesis without I/O pads
 ```
 
 [Bridge RTL](rtl/bridge.sv) · [Integration RTL](rtl/soc_top.sv) · [Testbench](tb/tb.sv) · [Synthesis statistics](docs/synthesis.txt)
@@ -35,6 +35,10 @@ python3 scripts/trace.py   # Regenerate the first-write illustration
 ![Simulated W-first RAM write with two APB wait cycles and B-channel backpressure](docs/write.svg)
 
 The first write captures data at 45 ns and the address at 65 ns. APB setup starts at 75 ns. PREADY stays low for two access cycles. RAM commits once at 115 ns and BVALID remains high until the response handshake at 165 ns.
+
+![Masked write and readback](docs/read.svg)
+
+With byte enables 0101, the RAM merges 0xAABBCCDD into 0x11223344 and returns **0x11BB33DD**. See the [waveform gallery](docs/waveforms.md) for GPIO concurrency, errors, timer expiry and reset recovery.
 
 ## Integration contract
 
@@ -63,6 +67,21 @@ A low-byte CTRL write starts from RELOAD or stops and clears COUNT. It takes pre
 
 ## Verification evidence
 
-Icarus Verilog 12.0 completed 336 writes and 330 reads with 666 APB completions and 1,294 wait cycles. The deterministic testbench compares randomized writes against a byte-wise RAM model across all 16 strobe masks and reads back every word. It checks split channels, concurrent requests, response stalls, GPIO, timer modes, errors and reset during an unfinished write. A cycle monitor checks APB phases and payload stability.
+Icarus Verilog 12.0 completed 337 writes and 332 reads with 669 APB completions and 1,294 wait cycles. The deterministic testbench compares randomized writes against a byte-wise RAM model across all 16 strobe masks and reads back every word. It checks split channels, concurrent requests, response stalls, GPIO, timer modes, errors and reset during an unfinished write. A cycle monitor checks APB phases and payload stability.
 
-Yosys 0.71 reported zero structural problems and 7,048 generic cells including the mapped RAM. This count depends on tool version and memory mapping. FPGA utilization, timing closure, power and hardware operation remain unmeasured.
+Yosys 0.71 reported zero structural problems and 7,114 generic cells including the mapped RAM. This count depends on tool version and memory mapping. FPGA utilization, timing closure, power and hardware operation remain unmeasured.
+
+
+### Xilinx 7-series mapping
+
+The separate [XC7 synthesis run](docs/xc7.txt) excludes I/O pads and maps the scratch RAM to distributed memory.
+
+| Resource | Count |
+|---|---:|
+| LUT2 through LUT6 | 403 |
+| Flip-flops (FDCE + FDRE) | 317 |
+| RAM64X1S | 32 |
+| CARRY4 | 10 |
+| Estimated logic cells | 344 |
+
+The estimate accounts for logic packing and is not an additional resource. To inspect the full output, download the simulation-and-synthesis artifact from a successful workflow run.
