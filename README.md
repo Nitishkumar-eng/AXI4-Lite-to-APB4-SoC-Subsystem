@@ -2,6 +2,14 @@
 
 A 32-bit SystemVerilog peripheral subsystem for a single synchronous clock domain. An AXI4-Lite initiator can drive GPIO, schedule interrupts and access 256 bytes of scratch RAM through one APB4 bus.
 
+[Architecture](#architecture) · [Register map](#register-map) · [Waveforms](docs/waveforms.md) · [CI](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions) · [Releases](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/releases) · [MIT](LICENSE)
+
+| Verification | Details |
+|---|---|
+| [Run locally](#run-locally) | `make figures synth xc7` after setup |
+| Regression | 337 writes, 332 reads, all 16 byte masks and 1,294 APB wait cycles. |
+| Scope | The bridge and peripherals share one clock and use a 32-bit data path. |
+
 ## Architecture
 
 ![Request channels, arbitration, APB peripherals and return path](docs/architecture.svg)
