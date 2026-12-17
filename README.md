@@ -1,10 +1,13 @@
-# AXI4-Lite to APB4 SoC subsystem
+# ![AXI4-Lite to APB4 SoC subsystem · 16 / 16 byte masks tested](docs/overview.svg)
 
-[![CI status](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions/workflows/verify.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI status](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions/workflows/verify.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[Follow a transfer through APB wait states](docs/waveforms.md)**  
+[Register map](#register-map) · [Run locally](#run-locally) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 A 32-bit SystemVerilog peripheral subsystem for a single synchronous clock domain. An AXI4-Lite initiator can drive GPIO, schedule interrupts and access 256 bytes of scratch RAM through one APB4 bus.
 
-[Architecture](#architecture) · [Register map](#register-map) · [Waveforms](docs/waveforms.md) · [CI](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/actions) · [Releases](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/releases)
+[Architecture](#architecture) · [Register map](#register-map) · [Waveforms](docs/waveforms.md) · [Releases](https://github.com/Nitishkumar-eng/AXI4-Lite-to-APB4-SoC-Subsystem/releases)
 
 | Verification | Details |
 |---|---|
